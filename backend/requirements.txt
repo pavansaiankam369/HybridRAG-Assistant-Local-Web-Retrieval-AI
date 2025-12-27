@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langchain
+langchain_community
+langchain_ollama
+pypdf
+python-docx
+unstructured
+chromadb
+python-multipart
+duckduckgo-search
+langchain-google-genai 
+google-generativeai
